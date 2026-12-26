@@ -39,6 +39,8 @@
   }
 
   @include m.tablet {
+    min-height: 4rem;
+    column-gap: v.$spacing-sm;
     font-size: v.$font-size-small;
 
     &__mark {
@@ -46,7 +48,11 @@
     }
 
     &__links {
-      column-gap: 0.875rem;
+      column-gap: clamp(v.$spacing-sm, 3vw, v.$spacing-md);
+
+      a {
+        min-width: 2.75rem;
+      }
     }
   }
 }

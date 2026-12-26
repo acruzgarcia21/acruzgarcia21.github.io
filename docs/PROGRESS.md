@@ -123,3 +123,12 @@ Build and lint passed. Edge checks on the static build covered navigation
 from all five pages and horizontal overflow from 320px to 1440px.
 Both homepage downloads matched the original file. Contact destinations
 match the r?sum?. Live external link checks remain in Task 12.
+
+## Task 10 ? Responsive design
+
+Adjusted navigation targets, heading sizes, tablet preview columns and
+media height limits. Kept the 1420px container cap and visible navigation.
+Build and lint passed. Edge checked all five production pages at 17 widths
+from 320px to 3440px with disclosures expanded. No horizontal page overflow.
+Emulated touch checks covered gallery buttons and gameplay in portrait and
+landscape. Physical phone verification remains outstanding.

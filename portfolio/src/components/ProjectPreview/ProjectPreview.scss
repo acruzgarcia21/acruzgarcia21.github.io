@@ -17,6 +17,14 @@
     }
   }
 
+  @media (v.$breakpoint-tablet < width <= v.$breakpoint-desktop) {
+    &,
+    &:nth-of-type(even) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: v.$spacing-lg;
+    }
+  }
+
   &__copy {
     display: grid;
     gap: v.$spacing-md;
@@ -47,6 +55,10 @@
     gap: v.$spacing-lg;
 
     a {
+      display: inline-flex;
+      align-items: center;
+      gap: v.$spacing-xs;
+      min-height: 2.75rem;
       text-underline-offset: 0.3em;
 
       &:hover,
