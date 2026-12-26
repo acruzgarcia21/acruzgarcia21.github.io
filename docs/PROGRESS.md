@@ -26,6 +26,13 @@ Three Cursed Knight PNG posters, three WebM clips, and a DOCX resume are
 in the corresponding public folders. Build and lint passed. All seven
 files matched their production copies. UI integration is pending.
 
+## Task 04 complete
+
+The navbar uses native links and wraps on narrow screens. Build and lint
+passed. Edge checks at 320, 375, 768, and 1440px found no horizontal overflow.
+Tab order, visible focus, reduced motion, and the downloaded resume were verified.
+Connect `#work`, `#about`, and `#contact` when their sections are built.
+
 ## Next step
 
-Start Task 04 with the navbar and verify keyboard focus on its links.
+Build the Task 05 hero with the existing name heading, role, and location.

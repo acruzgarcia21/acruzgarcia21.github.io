@@ -1,8 +1,13 @@
+import Navbar from './components/Navbar/Navbar'
+
 function App() {
   return (
-    <main>
-      <h1>Alejandro Cruz-Garcia</h1>
-    </main>
+    <>
+      <Navbar />
+      <main>
+        <h1>Alejandro Cruz-Garcia</h1>
+      </main>
+    </>
   )
 }
 

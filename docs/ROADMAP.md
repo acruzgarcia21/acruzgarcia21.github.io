@@ -8,7 +8,7 @@ Check responsiveness and accessibility as each section is built.
 | 01 Initial setup | Complete | Starter UI removed, app structure in place, name renders, build and lint pass. |
 | 02 Repository guidelines | Complete | Git and app roots identified and development rules recorded in AGENTS.md. |
 | 03 Global SCSS | Complete | Base styles confirmed, element defaults compiled, and reduced motion assigned to components that introduce motion. |
-| 04 Navbar | Pending | Personal mark, Work, About, Contact, and resume controls are responsive and keyboard accessible. |
+| 04 Navbar | Complete | Responsive ACG mark and links, keyboard focus, and resume download verified. Check section targets during Tasks 06 and 09. |
 | 05 Hero | Pending | Name, role, and location remain legible across screen sizes. |
 | 06 Gameplay showcase | Pending (clips and posters available) | Real Cursed Knight clips support navigation, playback controls, clip indicator, and reduced motion. |
 | 07 Featured project | Pending | Cursed Knight overview, expandable engineering breakdown, source link, and verified play link when available. |

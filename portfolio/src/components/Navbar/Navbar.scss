@@ -1,0 +1,52 @@
+@use '../../styles/variables' as v;
+@use '../../styles/mixins' as m;
+
+.navbar {
+  @include m.container;
+  @include m.flex-between;
+  flex-wrap: wrap;
+  gap: v.$spacing-xs v.$spacing-md;
+  min-height: 4.875rem;
+  padding-block: v.$spacing-sm;
+  border-bottom: 1px solid v.$color-border;
+  font-size: 0.9375rem;
+
+  &__mark {
+    font-size: 1.6875rem;
+    letter-spacing: -0.075em;
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: v.$spacing-xs 1.375rem;
+  }
+
+  a {
+    @include m.flex-center;
+    gap: v.$spacing-xs;
+    min-height: 2.75rem;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      color: v.$color-accent;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition: color v.$transition-fast;
+    }
+  }
+
+  @include m.tablet {
+    font-size: v.$font-size-small;
+
+    &__mark {
+      font-size: 1.375rem;
+    }
+
+    &__links {
+      column-gap: 0.875rem;
+    }
+  }
+}
