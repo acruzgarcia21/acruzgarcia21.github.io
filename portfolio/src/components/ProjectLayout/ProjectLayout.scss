@@ -1,0 +1,61 @@
+﻿@use '../../styles/mixins' as m;
+@use '../../styles/variables' as v;
+
+.project-layout {
+  @include m.container;
+  padding-block: clamp(v.$spacing-xl, 5vw, v.$spacing-3xl);
+  line-height: 1.5;
+
+  > header {
+    margin-block: v.$spacing-lg v.$spacing-xl;
+    color: v.$color-text-secondary;
+  }
+
+  h1 {
+    margin-bottom: v.$spacing-md;
+    color: v.$color-text-primary;
+    line-height: 1.1;
+    font-size: clamp(v.$font-size-large, 6.6vw, 6.75rem);
+    font-weight: 500;
+    letter-spacing: -0.055em;
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: v.$spacing-md;
+    margin-top: v.$spacing-md;
+    color: v.$color-text-primary;
+  }
+
+  > a,
+  &__links a {
+    text-underline-offset: 0.3em;
+
+    &:hover,
+    &:focus-visible {
+      color: v.$color-accent;
+    }
+  }
+
+  > .showcase {
+    width: 100%;
+  }
+
+  > h2 {
+    margin: v.$spacing-2xl 0 v.$spacing-md;
+    font-size: clamp(1.625rem, 2.5vw, v.$font-size-large);
+    letter-spacing: -0.045em;
+    font-weight: 500;
+  }
+
+  > a:last-child {
+    display: inline-block;
+    margin-top: v.$spacing-xl;
+  }
+
+  > p {
+    max-width: 68ch;
+    margin-bottom: v.$spacing-md;
+  }
+}

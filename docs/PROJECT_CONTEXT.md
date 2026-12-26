@@ -32,11 +32,11 @@ uses `projects/<slug>/index.html` and a page-specific React entry under
 `src/pages/`. Share Navbar and global SCSS. Use ordinary links, root-relative
 assets and homepage fragments such as `/#work`. No SPA fallback is required.
 
-Cursed Knight remains the flagship. The approved next stages introduce a
-shared project layout, typed project data and individual case studies.
-Move technical breakdowns to project pages as they become ready. Selected
-Projects will alternate real media and text on desktop and stack consistently
-on mobile. Keep the current homepage until those migrations.
+Cursed Knight remains the flagship. ProjectLayout and typed records in
+`src/data/projects.ts` support four dedicated case studies. Selected Projects
+alternates screenshots and source excerpts with text on desktop and stacks
+media first on mobile. Keep the seven detailed Cursed Knight sections on its
+project page. Use only verified project media and links.
 
 Keep component styles beside
 their TSX, shared Sass in `src/styles/`, typed content in `src/data/`, shared

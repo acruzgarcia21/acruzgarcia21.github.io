@@ -12,6 +12,9 @@ export default defineConfig({
       input: {
         home: resolve(import.meta.dirname, 'index.html'),
         cursedKnight: resolve(import.meta.dirname, 'projects/cursed-knight/index.html'),
+        marketplace: resolve(import.meta.dirname, 'projects/sfsu-marketplace/index.html'),
+        gameSmith: resolve(import.meta.dirname, 'projects/gamesmith/index.html'),
+        fileSystem: resolve(import.meta.dirname, 'projects/file-system/index.html'),
       },
     },
   },

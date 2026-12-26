@@ -81,6 +81,36 @@ clips on a static server with no SPA fallback. An unknown path returned
 404 as expected. No browser errors on the two pages. About and Contact
 targets remain pending Task 09. No deployment yet.
 
+## Task 07.4 complete
+
+The homepage and dedicated page share Cursed Knight data from
+`src/data/projects.ts`. ProjectLayout owns navigation, the main landmark
+and metadata. The page supplies the description as children.
+Build, lint and static-server browser checks passed. Homepage screenshots
+matched the baseline at 375px and 1440px. Verified optional field omission,
+project navigation, all three clips and seven homepage disclosures.
+
+## Tasks 07.5–07.7 and 08 complete
+
+The homepage keeps the flagship gameplay and overview. The Cursed Knight
+case study contains TechnicalBreakdown with all seven sections and 19 links.
+Selected Projects replaces Other work. Each preview links to a dedicated
+case study and repository. Switch-It-Up and GameSmith use real screenshots.
+Custom File System shows the allocation loop from fsFreeSpace.c.
+
+Build and lint passed. Edge checks on a static server covered all five pages,
+navigation, refresh, six viewport widths, gameplay and disclosures. No
+verified itch.io URL or terminal recording was available.
+
 ## Next step
 
-Task 07.4 introduces shared project data types and layout.
+Task 09 adds About, Contact and the footer.
+
+## Project screenshot galleries
+
+Switch-It-Up opens on the searchable listings grid, followed by item details,
+seller messaging, sign-in, the dashboard and listing creation.
+GameSmith opens on the prompt, followed by the workspace and scene choices.
+Both pages and the homepage use ProjectGallery with native scroll snapping.
+Build, lint and Edge checks passed, including keyboard controls and scrolling
+at 320px and 1440px. Physical touch input still needs a manual check.

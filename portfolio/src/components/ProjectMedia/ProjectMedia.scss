@@ -1,0 +1,27 @@
+﻿@use '../../styles/variables' as v;
+
+.project-media {
+  width: 100%;
+  min-width: 0;
+  max-height: 75vh;
+  object-fit: contain;
+
+  &--code {
+    max-height: none;
+    background: v.$color-surface;
+    padding: clamp(v.$spacing-md, 3vw, v.$spacing-2xl);
+
+    figcaption {
+      color: v.$color-text-secondary;
+      font-size: v.$font-size-small;
+    }
+
+    pre {
+      margin: v.$spacing-lg 0 0;
+      font-size: clamp(0.75rem, 1.15vw, 1.125rem);
+      line-height: 1.7;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+  }
+}

@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import AdditionalProjects from './components/AdditionalProjects/AdditionalProjects'
+import SelectedProjects from './components/SelectedProjects/SelectedProjects'
 import FeaturedProject from './components/FeaturedProject/FeaturedProject'
 import GameplayShowcase from './components/GameplayShowcase/GameplayShowcase'
 import Hero from './components/Hero/Hero'
@@ -22,7 +22,7 @@ function App() {
         <Hero />
         <GameplayShowcase />
         <FeaturedProject />
-        <AdditionalProjects />
+        <SelectedProjects />
       </main>
     </>
   )

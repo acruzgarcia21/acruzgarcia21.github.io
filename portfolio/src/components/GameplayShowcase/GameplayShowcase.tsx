@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
 import { gameplayClips } from '../../data/gameplayClips'
+import { cursedKnight } from '../../data/projects'
 import './GameplayShowcase.scss'
 
 function GameplayShowcase() {
@@ -41,7 +42,7 @@ function GameplayShowcase() {
         ref={videoRef}
         src={clip.src}
         poster={clip.poster}
-        aria-label={`Cursed Knight gameplay, ${clip.title}`}
+        aria-label={`${cursedKnight.title} gameplay, ${clip.title}`}
         muted
         loop
         playsInline
@@ -62,7 +63,7 @@ function GameplayShowcase() {
           {playing ? 'Pause clip' : 'Play clip'}
         </button>
         <span className="showcase__title" aria-live="polite" aria-atomic="true">
-          Cursed Knight / {clip.title}
+          {cursedKnight.title} / {clip.title}
         </span>
         <div className="showcase__controls">
           <button type="button" aria-label="Previous clip" onClick={() => changeClip(-1)}>←</button>

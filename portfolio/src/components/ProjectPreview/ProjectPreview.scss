@@ -1,0 +1,70 @@
+﻿@use '../../styles/variables' as v;
+@use '../../styles/mixins' as m;
+
+.project-preview {
+  display: grid;
+  grid-template-columns: 55% 40%;
+  column-gap: 5%;
+  align-items: center;
+  padding-block: clamp(v.$spacing-xl, 5vw, v.$spacing-4xl);
+  border-bottom: 1px solid v.$color-border;
+
+  &:nth-of-type(even) {
+    grid-template-columns: 40% 55%;
+
+    .project-media {
+      order: 1;
+    }
+  }
+
+  &__copy {
+    display: grid;
+    gap: v.$spacing-md;
+    line-height: 1.5;
+    max-width: 68ch;
+
+    &:only-child {
+      grid-column: 1 / -1;
+    }
+  }
+
+  h3 {
+    margin: 0;
+    font-size: clamp(v.$font-size-large, 3vw, v.$font-size-xl);
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -0.05em;
+  }
+
+  &__meta {
+    color: v.$color-text-secondary;
+    font-size: 1rem;
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: v.$spacing-lg;
+
+    a {
+      text-underline-offset: 0.3em;
+
+      &:hover,
+      &:focus-visible {
+        color: v.$color-accent;
+      }
+    }
+  }
+
+  @include m.tablet {
+    &,
+    &:nth-of-type(even) {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: v.$spacing-lg;
+
+      .project-media {
+        order: 0;
+      }
+    }
+  }
+}
