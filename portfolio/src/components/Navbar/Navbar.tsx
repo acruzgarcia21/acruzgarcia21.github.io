@@ -12,7 +12,7 @@ function Navbar() {
           <a href="/#work">Work</a>
           <a href="/#about">About</a>
           <a href="/#contact">Contact</a>
-          <a href="/resume/Resume.docx" download>
+          <a href="/resume/Alejandro_Cruz-Garcia_Resume.pdf" download>
             Résumé <span aria-hidden="true">↓</span>
           </a>
         </div>

@@ -10,7 +10,7 @@ function Footer() {
       <div className="footer__links">
         <a href="https://github.com/acruzgarcia21">GitHub</a>
         <a href="https://linkedin.com/in/acruzgarcia">LinkedIn</a>
-        <a href="/resume/Resume.docx" download>Download résumé (DOCX)</a>
+        <a href="/resume/Alejandro_Cruz-Garcia_Resume.pdf" download>Download résumé (PDF)</a>
       </div>
       <small>© {new Date().getFullYear()} Alejandro Cruz-Garcia</small>
     </footer>
