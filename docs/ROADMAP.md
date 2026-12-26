@@ -31,8 +31,8 @@ Check responsiveness and accessibility as each section is built.
 | 08.12 Screenshot galleries | Complete | Shared scrollable previews on the homepage and both application pages. |
 | 09 About, contact and footer | Complete | Background, experience, resume download, and contact links match the supplied r?sum?. |
 | 10 Responsive design | Complete | Check all sections across breakpoints for overflow, readability, and usable controls. |
-| 11 Accessibility and optimization | Pending | Verify keyboard flow, focus, contrast, reduced motion, and media loading. |
-| 12 GitHub Pages | Pending | GitHub Actions publishes the production build and the live site, links, and assets are verified. |
+| 11 Accessibility, SEO and optimization | Complete | Verify keyboard flow, focus, contrast, reduced motion, and media loading. |
+| 12 GitHub Pages | In progress | GitHub Actions publishes the production build and the live site, links, and assets are verified. |
 
 ## Future enhancements
 

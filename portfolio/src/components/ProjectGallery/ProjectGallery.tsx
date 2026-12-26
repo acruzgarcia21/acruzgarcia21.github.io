@@ -37,13 +37,21 @@ function ProjectGallery({ label, images }: GalleryProps) {
           }
         }}
       >
-        {images.map(image => (
-          <img key={image.src} src={image.src} alt={image.alt} loading="lazy" />
+        {images.map((image, position) => (
+          <img
+            key={image.src}
+            src={image.src}
+            alt={image.alt}
+            aria-hidden={position !== index}
+            loading="lazy"
+            fetchPriority={position === index ? 'auto' : 'low'}
+          />
         ))}
       </div>
       <figcaption>
         <span aria-live="polite" aria-atomic="true">
           {index + 1} / {images.length} · {images[index].caption}
+          <span className="visually-hidden">. {images[index].alt}</span>
         </span>
         <button type="button" aria-label="Previous screenshot" onClick={() => move(-1)}>←</button>
         <button type="button" aria-label="Next screenshot" onClick={() => move(1)}>→</button>

@@ -14,8 +14,8 @@ function ProjectPreview({ project }: { project: Project }) {
         </p>
         <p>{project.summary}</p>
         <div className="project-preview__links">
-          <a href={project.url}>View Project <span aria-hidden="true">→</span></a>
-          {project.github && <a href={project.github}>GitHub <span aria-hidden="true">↗</span></a>}
+          <a href={project.url} aria-label={`View Project: ${project.title}`}>View Project <span aria-hidden="true">→</span></a>
+          {project.github && <a href={project.github} aria-label={`GitHub: ${project.title}`}>GitHub <span aria-hidden="true">↗</span></a>}
         </div>
       </div>
     </article>

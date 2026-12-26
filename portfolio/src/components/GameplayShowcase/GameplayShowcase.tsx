@@ -1,9 +1,17 @@
-import { useRef, useState } from 'react'
+import { useRef, useState, useSyncExternalStore } from 'react'
 import { gameplayClips } from '../../data/gameplayClips'
 import { cursedKnight } from '../../data/projects'
 import './GameplayShowcase.scss'
 
+const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)')
+
+function subscribeToMotion(onChange: () => void) {
+  motionPreference.addEventListener('change', onChange)
+  return () => motionPreference.removeEventListener('change', onChange)
+}
+
 function GameplayShowcase() {
+  const reducedMotion = useSyncExternalStore(subscribeToMotion, () => motionPreference.matches)
   const videoRef = useRef<HTMLVideoElement>(null)
   const [index, setIndex] = useState(0)
   const [playing, setPlaying] = useState(false)
@@ -29,7 +37,6 @@ function GameplayShowcase() {
   }
 
   function changeClip(direction: -1 | 1) {
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     if (reducedMotion) setPlaying(false)
     setError(false)
     setIndex(current => (current + direction + count) % count)
@@ -43,13 +50,15 @@ function GameplayShowcase() {
         src={clip.src}
         poster={clip.poster}
         aria-label={`${cursedKnight.title} gameplay, ${clip.title}`}
+        aria-describedby="clip-description"
         muted
-        loop
+        loop={!reducedMotion}
         playsInline
         preload="none"
         autoPlay={playing}
         onClick={togglePlayback}
         onPlay={() => setPlaying(true)}
+        onEnded={() => setPlaying(false)}
         onPause={() => setPlaying(false)}
         onError={() => {
           setPlaying(false)
@@ -64,6 +73,7 @@ function GameplayShowcase() {
         </button>
         <span className="showcase__title" aria-live="polite" aria-atomic="true">
           {cursedKnight.title} / {clip.title}
+          <span id="clip-description" className="visually-hidden">. {clip.description}</span>
         </span>
         <div className="showcase__controls">
           <button type="button" aria-label="Previous clip" onClick={() => changeClip(-1)}>←</button>

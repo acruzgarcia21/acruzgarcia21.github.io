@@ -56,3 +56,17 @@
     }
   }
 }
+
+.skip-link {
+  position: absolute;
+  left: v.$spacing-md;
+  top: v.$spacing-md;
+  z-index: 1;
+  padding: v.$spacing-md;
+  background: v.$color-surface;
+  transform: translateY(-150%);
+
+  &:focus {
+    transform: none;
+  }
+}

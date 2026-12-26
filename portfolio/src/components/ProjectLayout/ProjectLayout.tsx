@@ -14,7 +14,7 @@ function ProjectLayout({ project, returnId = project.id, children }: ProjectLayo
   return (
     <>
       <Navbar />
-      <main className="project-layout">
+      <main id="main" tabIndex={-1} className="project-layout">
         <a href={`/#${returnId}`}>← Back to projects</a>
         <header>
           <h1>{project.title}</h1>

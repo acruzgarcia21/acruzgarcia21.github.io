@@ -18,8 +18,8 @@ function FeaturedProject() {
             {cursedKnight.metrics.join(' · ')}
           </p>
           <div className="featured-project__sources">
-            <a href={cursedKnight.url}>View Project <span aria-hidden="true">→</span></a>
-            <a href={cursedKnight.github}>
+            <a href={cursedKnight.url} aria-label={`View Project: ${cursedKnight.title}`}>View Project <span aria-hidden="true">→</span></a>
+            <a href={cursedKnight.github} aria-label={`GitHub: ${cursedKnight.title}`}>
               GitHub <span aria-hidden="true">↗</span>
             </a>
           </div>

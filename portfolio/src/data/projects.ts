@@ -36,32 +36,32 @@ export const marketplace = {
     label: 'Switch-It-Up screenshots',
     images: [
       {
-        src: '/images/switch-it-up-homepage.png',
+        src: '/images/switch-it-up-homepage.webp',
         caption: 'Browse listings',
         alt: 'Featured listings with marketplace search, category filters, price range and sorting',
       },
       {
-        src: '/images/switch-it-up-item-details.png',
+        src: '/images/switch-it-up-item-details.webp',
         caption: 'Item details',
         alt: 'Speaker listing with pickup location, seller information and offer controls',
       },
       {
-        src: '/images/switch-it-up-message-seller.png',
+        src: '/images/switch-it-up-message-seller.webp',
         caption: 'Message seller',
         alt: 'Conversation window for a calculus study guide',
       },
       {
-        src: '/images/switch-it-up-login.png',
+        src: '/images/switch-it-up-login.webp',
         caption: 'Sign in',
         alt: 'Switch-It-Up sign-in form for students with an SFSU email address',
       },
       {
-        src: '/images/switch-it-up-dashboard.png',
+        src: '/images/switch-it-up-dashboard.webp',
         caption: 'Dashboard',
         alt: 'Switch-It-Up dashboard showing student listings and messages',
       },
       {
-        src: '/images/switch-it-up.png',
+        src: '/images/switch-it-up.webp',
         caption: 'Create listing',
         alt: 'Listing editor with photo uploads, course tag and pickup location fields',
       },
@@ -88,17 +88,17 @@ export const gameSmith = {
     label: 'GameSmith screenshots',
     images: [
       {
-        src: '/images/gamesmith-prompt.png',
+        src: '/images/gamesmith-prompt.webp',
         caption: 'Initial prompt',
         alt: 'GameSmith prompt with a dark fantasy RPG idea and suggested starting points',
       },
       {
-        src: '/images/gamesmith-workspace.png',
+        src: '/images/gamesmith-workspace.webp',
         caption: 'Narrative workspace',
         alt: 'Story history, character notes and two possible actions in a pirate adventure',
       },
       {
-        src: '/images/gamesmith.png',
+        src: '/images/gamesmith.webp',
         caption: 'Scene choices',
         alt: 'Scene editor offering a choice between fighting a phantom and trading a memory',
       },

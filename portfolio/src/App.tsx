@@ -20,7 +20,7 @@ function App() {
   return (
     <>
       <Navbar />
-      <main>
+      <main id="main" tabIndex={-1}>
         <Hero />
         <GameplayShowcase />
         <FeaturedProject />

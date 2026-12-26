@@ -132,3 +132,28 @@ Build and lint passed. Edge checked all five production pages at 17 widths
 from 320px to 3440px with disclosures expanded. No horizontal page overflow.
 Emulated touch checks covered gallery buttons and gameplay in portrait and
 landscape. Physical phone verification remains outstanding.
+
+## Task 11 - Accessibility, SEO and optimization
+
+Added skip navigation, descriptive project links, gallery announcements,
+gameplay descriptions and reduced-motion playback handling. Static HTML
+now includes canonical URLs, social metadata and a shared SVG favicon.
+The five preview JPEGs use the GitHub Pages origin. Update these URLs
+if the site moves to a custom domain.
+
+The original PNG and WebM files remain in portfolio/src/assets/originals.
+Published WebP images and VP9 clips total 1.14 MB, down from 9.36 MB.
+Gallery images remain lazy-loaded. The first gameplay poster is preloaded.
+
+Build, lint, keyboard controls, gallery navigation, reduced motion, local
+preview assets and the browser accessibility tree were checked in Edge.
+Local mobile Lighthouse performance scores were 97 (home), 100 (Cursed
+Knight), 94 (Switch-It-Up), 99 (GameSmith) and 100 (Custom File System).
+All five scored 100 for accessibility, best practices and SEO. These lab
+results do not replace manual screen reader checks or live deployment tests.
+
+## Task 12 - GitHub Pages workflow
+
+Prepared .github/workflows/pages.yml for pushes to main and manual runs.
+Local lint and build passed with five HTML entry points and the resume.
+GitHub deployment, live checks and the custom domain cutover are pending.

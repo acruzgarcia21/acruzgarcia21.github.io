@@ -51,3 +51,12 @@ button:not(:disabled) {
   outline: 2px solid v.$color-accent;
   outline-offset: 4px;
 }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
