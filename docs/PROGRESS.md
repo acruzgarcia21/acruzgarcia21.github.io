@@ -61,6 +61,26 @@ Build and lint passed. Edge checks covered keyboard focus, independent
 expansion, reduced motion, alignment and overflow from 320 to 1920px.
 The Work link, three gameplay clips, posters and playback controls passed.
 
+## Task 08 complete
+
+Other work presents three independently expandable projects from typed data.
+Build and lint passed. Edge checks verified keyboard focus, independent
+expansion, reduced motion and layout at seven widths from 320 to 1440px.
+The Work link and all three gameplay clips passed regression checks.
+
+## Tasks 07.2 and 07.3 complete
+
+Approved the multi-page design. Vite 8.4.6 builds both `/` and
+`/projects/cursed-knight/`. The project page is intentionally minimal.
+The homepage still contains all seven technical sections and Other work.
+App resolves incoming fragments after React mounts the homepage.
+
+Build, TypeScript and lint passed. Edge verified direct access, reload,
+back/forward, Work and return links, shared styling, resume and all three
+clips on a static server with no SPA fallback. An unknown path returned
+404 as expected. No browser errors on the two pages. About and Contact
+targets remain pending Task 09. No deployment yet.
+
 ## Next step
 
-Build Task 08 with SFSU Marketplace, GameSmith, and Custom File System.
+Task 07.4 introduces shared project data types and layout.

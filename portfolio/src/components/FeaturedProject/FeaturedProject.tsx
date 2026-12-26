@@ -30,9 +30,12 @@ function FeaturedProject() {
           <p className="featured-project__meta">
             50 playable cards · 20 enemies · 15 relics · 3 acts
           </p>
-          <a href="https://github.com/acruzgarcia21/Cursed-Knight">
-            View source on GitHub <span aria-hidden="true">↗</span>
-          </a>
+          <div className="featured-project__sources">
+            <a href="/projects/cursed-knight/">View Project <span aria-hidden="true">→</span></a>
+            <a href="https://github.com/acruzgarcia21/Cursed-Knight">
+              View source on GitHub <span aria-hidden="true">↗</span>
+            </a>
+          </div>
         </div>
       </div>
 

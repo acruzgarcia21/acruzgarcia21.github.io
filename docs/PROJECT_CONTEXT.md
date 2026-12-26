@@ -12,7 +12,7 @@ engineering decisions to show what Alejandro built and how it works.
   deck-building roguelike features branching maps and a corruption mechanic.
   Highlight ScriptableObject definitions, independent runtime card instances,
   coroutine combat sequencing, enemy AI, and JSON checkpoints with stable IDs.
-- **SFSU Marketplace** involved leading eight people including Alejandro on a
+- **Switch-It-Up** (SFSU Student Marketplace) involved leading eight people including Alejandro on a
   React, Express, and MySQL marketplace. Cover frontend and backend coordination,
   messaging, search, and deployment on EC2 with NGINX and PM2.
 - **GameSmith** is an AI-assisted interactive storytelling app. Alejandro led
@@ -25,9 +25,20 @@ engineering decisions to show what Alejandro built and how it works.
 
 ## Architecture
 
-Use React, TypeScript, Vite, SCSS, and ESLint in `portfolio/`. Start with one
-page of semantic sections. Add routing, state libraries, animation libraries,
-or UI frameworks only for demonstrated needs. Keep component styles beside
+Use React, TypeScript, Vite, SCSS, and ESLint in `portfolio/`. Vite builds
+multiple HTML entries via `build.rolldownOptions.input` with base `/`.
+The homepage uses `index.html` and `src/main.tsx`. Each dedicated project
+uses `projects/<slug>/index.html` and a page-specific React entry under
+`src/pages/`. Share Navbar and global SCSS. Use ordinary links, root-relative
+assets and homepage fragments such as `/#work`. No SPA fallback is required.
+
+Cursed Knight remains the flagship. The approved next stages introduce a
+shared project layout, typed project data and individual case studies.
+Move technical breakdowns to project pages as they become ready. Selected
+Projects will alternate real media and text on desktop and stack consistently
+on mobile. Keep the current homepage until those migrations.
+
+Keep component styles beside
 their TSX, shared Sass in `src/styles/`, typed content in `src/data/`, shared
 types in `src/types/`, and public media and resume files under `public/`.
 
