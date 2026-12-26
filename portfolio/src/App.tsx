@@ -3,6 +3,8 @@ import SelectedProjects from './components/SelectedProjects/SelectedProjects'
 import FeaturedProject from './components/FeaturedProject/FeaturedProject'
 import GameplayShowcase from './components/GameplayShowcase/GameplayShowcase'
 import Hero from './components/Hero/Hero'
+import About from './components/About/About'
+import Footer from './components/Footer/Footer'
 import Navbar from './components/Navbar/Navbar'
 
 function App() {
@@ -23,7 +25,9 @@ function App() {
         <GameplayShowcase />
         <FeaturedProject />
         <SelectedProjects />
+        <About />
       </main>
+      <Footer />
     </>
   )
 }

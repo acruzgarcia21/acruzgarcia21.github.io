@@ -114,3 +114,12 @@ GameSmith opens on the prompt, followed by the workspace and scene choices.
 Both pages and the homepage use ProjectGallery with native scroll snapping.
 Build, lint and Edge checks passed, including keyboard controls and scrolling
 at 320px and 1440px. Physical touch input still needs a manual check.
+
+## Task 09 ? About, contact and footer
+
+Added the homepage introduction, education, experience and technical skills.
+The shared footer includes contact links and the existing DOCX download.
+Build and lint passed. Edge checks on the static build covered navigation
+from all five pages and horizontal overflow from 320px to 1440px.
+Both homepage downloads matched the original file. Contact destinations
+match the r?sum?. Live external link checks remain in Task 12.

@@ -1,0 +1,44 @@
+﻿@use '../../styles/mixins' as m;
+@use '../../styles/variables' as v;
+
+.footer {
+  @include m.container;
+  padding-block: clamp(v.$spacing-2xl, 6vw, v.$spacing-4xl) v.$spacing-xl;
+  border-top: 1px solid v.$color-border;
+
+  h2 {
+    margin-bottom: v.$spacing-md;
+    color: v.$color-text-secondary;
+    font-size: v.$font-size-medium;
+    font-weight: 500;
+  }
+
+  a {
+    text-underline-offset: 0.25em;
+
+    &:hover,
+    &:focus-visible {
+      color: v.$color-accent;
+      text-decoration: underline;
+    }
+  }
+
+  &__email {
+    font-size: clamp(v.$font-size-medium, 5vw, 4rem);
+    letter-spacing: -0.045em;
+    overflow-wrap: anywhere;
+    text-decoration: none;
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: v.$spacing-md v.$spacing-lg;
+    margin-block: v.$spacing-xl v.$spacing-3xl;
+  }
+
+  small {
+    color: v.$color-text-secondary;
+    font-size: v.$font-size-small;
+  }
+}

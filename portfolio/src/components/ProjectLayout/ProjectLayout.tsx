@@ -1,5 +1,6 @@
 ﻿import type { ReactNode } from 'react'
 import type { Project } from '../../types/project'
+import Footer from '../Footer/Footer'
 import Navbar from '../Navbar/Navbar'
 import './ProjectLayout.scss'
 
@@ -35,6 +36,7 @@ function ProjectLayout({ project, returnId = project.id, children }: ProjectLayo
         {children}
         <a href={`/#${returnId}`}>← Back to projects</a>
       </main>
+      <Footer />
     </>
   )
 }

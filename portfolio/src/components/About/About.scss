@@ -1,0 +1,52 @@
+﻿@use '../../styles/mixins' as m;
+@use '../../styles/variables' as v;
+
+.about {
+  @include m.container;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(v.$spacing-xl, 6vw, v.$spacing-4xl);
+  padding-block: clamp(v.$spacing-2xl, 6vw, v.$spacing-4xl);
+  border-top: 1px solid v.$color-border;
+
+  @include m.tablet {
+    grid-template-columns: 1fr;
+  }
+
+  h2 {
+    font-size: clamp(v.$font-size-large, 4vw, 4rem);
+    font-weight: 500;
+    letter-spacing: -0.055em;
+  }
+
+  p {
+    margin-top: v.$spacing-md;
+    color: v.$color-text-secondary;
+    max-width: 60ch;
+    line-height: 1.6;
+  }
+
+  h2 + p {
+    font-size: clamp(v.$font-size-medium, 2vw, 1.75rem);
+    line-height: 1.4;
+    color: v.$color-text-primary;
+  }
+
+  h3 {
+    font-size: v.$font-size-medium;
+    font-weight: 500;
+
+    &:not(:first-child) {
+      margin-top: v.$spacing-xl;
+    }
+  }
+
+  &__background p {
+    margin-top: v.$spacing-sm;
+  }
+
+  strong {
+    color: v.$color-text-primary;
+    font-weight: 500;
+  }
+}
