@@ -46,6 +46,21 @@ posters and videos, keyboard controls, wraparound, pause, and reduced-motion
 behavior. No horizontal overflow at five widths from 320 to 1440px.
 Build and lint passed.
 
+## Task 07 complete
+
+The Cursed Knight section includes a native disclosure for card upgrades
+and combat sequencing, plus the supplied GitHub source link. Build and lint
+passed. Edge verified keyboard toggling, link focus, and no horizontal
+overflow at six widths from 320 to 1440px. No play URL has been supplied.
+
+## Task 07.1 complete
+
+The featured project now uses typed data for seven independent technical
+disclosures. Verified all 19 source paths and line ranges against v1.0.0.
+Build and lint passed. Edge checks covered keyboard focus, independent
+expansion, reduced motion, alignment and overflow from 320 to 1920px.
+The Work link, three gameplay clips, posters and playback controls passed.
+
 ## Next step
 
-Build the Task 07 Cursed Knight overview and expandable technical breakdown.
+Build Task 08 with SFSU Marketplace, GameSmith, and Custom File System.

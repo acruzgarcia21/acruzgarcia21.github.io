@@ -11,9 +11,16 @@ Check responsiveness and accessibility as each section is built.
 | 04 Navbar | Complete | Responsive ACG mark and links, keyboard focus, and resume download verified. Check section targets during Tasks 06 and 09. |
 | 05 Hero | Complete | Name, role, and location adapt to available width and align with the navbar. |
 | 06 Gameplay showcase | Complete | Three Cursed Knight clips with playback controls, navigation, clip indicator, and reduced-motion behavior. |
-| 07 Featured project | Pending | Cursed Knight overview, expandable engineering breakdown, source link, and verified play link when available. |
+| 07 Featured project | Complete | Cursed Knight overview, expandable engineering breakdown, and source link. Add a verified play link when available. |
+| 07.1 Technical showcase | Complete | Seven independent disclosures, release metrics and source links pinned to v1.0.0. |
 | 08 Additional projects | Pending | Marketplace, GameSmith, and file system show accurate contributions and technologies. |
 | 09 About and contact | Pending | Background, experience, resume download, and approved contact links are present and verified. |
 | 10 Responsive design | Pending | Check all sections across breakpoints for overflow, readability, and usable controls. |
 | 11 Accessibility and optimization | Pending | Verify keyboard flow, focus, contrast, reduced motion, and media loading. |
 | 12 GitHub Pages | Pending | GitHub Actions publishes the production build and the live site, links, and assets are verified. |
+
+## Future enhancements
+
+- Interactive targeting mathematics demonstration comparing parameter and distance spacing.
+- Interactive enemy AI decision-making demonstration with changing battlefield conditions.
+- Interactive runtime card identity demonstration showing upgrades to individual copies.
