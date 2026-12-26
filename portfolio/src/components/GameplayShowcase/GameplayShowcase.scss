@@ -1,0 +1,71 @@
+@use '../../styles/variables' as v;
+@use '../../styles/mixins' as m;
+
+.showcase {
+  @include m.container;
+  background: v.$color-surface;
+  font-size: 0.9375rem;
+
+  video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    max-height: 65vh;
+    object-fit: contain;
+    background: #090910;
+    cursor: pointer;
+  }
+
+  &__bar {
+    @include m.flex-between;
+    flex-wrap: wrap;
+    gap: v.$spacing-sm;
+    padding: v.$spacing-sm v.$spacing-lg;
+  }
+
+  &__title {
+    color: v.$color-text-secondary;
+  }
+
+  &__controls {
+    @include m.flex-center;
+    gap: v.$spacing-sm;
+    font-variant-numeric: tabular-nums;
+
+    button {
+      font-size: 1.5rem;
+    }
+  }
+
+  button {
+    @include m.flex-center;
+    gap: v.$spacing-sm;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+
+    &:hover,
+    &:focus-visible {
+      color: v.$color-accent;
+    }
+  }
+
+  [role='alert'] {
+    padding: v.$spacing-md;
+  }
+
+  @include m.tablet {
+    font-size: v.$font-size-small;
+
+    &__bar {
+      padding-inline: v.$spacing-sm;
+    }
+
+    &__title {
+      order: -1;
+      width: 100%;
+    }
+  }
+}

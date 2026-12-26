@@ -10,7 +10,7 @@ Check responsiveness and accessibility as each section is built.
 | 03 Global SCSS | Complete | Base styles confirmed, element defaults compiled, and reduced motion assigned to components that introduce motion. |
 | 04 Navbar | Complete | Responsive ACG mark and links, keyboard focus, and resume download verified. Check section targets during Tasks 06 and 09. |
 | 05 Hero | Complete | Name, role, and location adapt to available width and align with the navbar. |
-| 06 Gameplay showcase | Pending (clips and posters available) | Real Cursed Knight clips support navigation, playback controls, clip indicator, and reduced motion. |
+| 06 Gameplay showcase | Complete | Three Cursed Knight clips with playback controls, navigation, clip indicator, and reduced-motion behavior. |
 | 07 Featured project | Pending | Cursed Knight overview, expandable engineering breakdown, source link, and verified play link when available. |
 | 08 Additional projects | Pending | Marketplace, GameSmith, and file system show accurate contributions and technologies. |
 | 09 About and contact | Pending | Background, experience, resume download, and approved contact links are present and verified. |

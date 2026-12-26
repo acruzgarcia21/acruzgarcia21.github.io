@@ -39,7 +39,13 @@ The hero contains the page's single heading, role, and location. Build and
 lint passed. Edge checks at eight widths from 320 to 1920px confirmed navbar
 alignment, a single heading, and no horizontal overflow.
 
+## Task 06 complete
+
+The Work link targets the gameplay showcase. Edge tests verified all three
+posters and videos, keyboard controls, wraparound, pause, and reduced-motion
+behavior. No horizontal overflow at five widths from 320 to 1440px.
+Build and lint passed.
+
 ## Next step
 
-Build the Task 06 gameplay showcase with the three Cursed Knight clips
-and posters. Connect the Work link to the showcase.
+Build the Task 07 Cursed Knight overview and expandable technical breakdown.
