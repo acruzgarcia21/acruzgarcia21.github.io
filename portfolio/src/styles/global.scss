@@ -1,0 +1,26 @@
+@use './variables' as v;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+figure {
+  margin: 0;
+}
+
+body {
+  background-color: v.$color-background;
+  color: v.$color-text-primary;
+  font-family: v.$font-primary;
+  font-size: v.$font-size-body;
+}

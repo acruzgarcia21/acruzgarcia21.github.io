@@ -14,6 +14,14 @@ is the deployment target.
 
 The Vite application lives in `portfolio/` under the Git root. Run npm
 commands from that directory. All `src/` paths below are relative to it.
+Discuss any change to this layout with Alejandro first.
+
+Use [project context](docs/PROJECT_CONTEXT.md) for design and content,
+[roadmap](docs/ROADMAP.md) for completion criteria, and
+[progress](docs/PROGRESS.md) for the last verified milestone. Consult these
+when resuming work. Update progress and the roadmap after meaningful
+implementation milestones. Keep private details and conversations out of
+public documentation.
 
 ## Development philosophy
 
@@ -27,13 +35,18 @@ while keeping him in control of the project.
 - Implement only explicitly requested functionality. Leave future features
   for the tasks that request them.
 - Preserve unrelated user changes and avoid unnecessary rewrites of working code.
+  Never silently delete existing work.
+- Verify project claims and links against supplied or confirmed information.
+  Keep planned work distinct from released projects.
 - Follow existing conventions and favor readable, maintainable solutions.
 - Avoid overengineering and unnecessary dependencies.
 - Explain important architectural decisions and their trade-offs.
 - Keep TypeScript type-safe. Use `any` only when genuinely necessary.
 - Never commit or push without explicit authorization.
 - After implementation tasks, run `npm run build` and `npm run lint` from
-  `portfolio/`. Report failures and any checks you could not run.
+  `portfolio/`. Inspect the changes and report errors, warnings, skipped
+  checks, and anything requiring browser verification. Only claim verified
+  results. Skip builds for documentation-only changes.
 
 ## Component architecture
 
@@ -41,7 +54,7 @@ while keeping him in control of the project.
 - Give each major component its own directory under `src/components/`.
   Keep its TSX and SCSS files together.
 - Keep component-specific styles separate from global styles in `src/styles/`.
-- Store reusable project information in `src/data/` and shared TypeScript
+- Store reusable project information as typed data in `src/data/` and shared TypeScript
   definitions in `src/types/`.
 - Extract reusable components when actual reuse exists. Avoid abstractions
   based on hypothetical future needs.
@@ -49,6 +62,7 @@ while keeping him in control of the project.
 ## Styling guidelines
 
 - Use SCSS with shared variables for colors, spacing, and typography.
+  Load Sass modules with `@use` where appropriate.
 - Use mixins where they simplify repeated styling.
 - Follow consistent class naming conventions.
 - Build responsive layouts with semantic HTML.
@@ -65,6 +79,11 @@ portfolio aesthetics, excessive animation, and decoration without a clear
 purpose. Do not use fake statistics or skill percentage bars.
 
 ## Communication
+
+Be direct and concise. Assume familiarity with programming fundamentals.
+Challenge unnecessary complexity and recommend an approach with reasons.
+For debugging, inspect the implementation and establish the cause before
+proposing edits. For questions and examples, respond in chat without editing.
 
 ### Implementation tasks
 
@@ -83,3 +102,6 @@ Explain concepts clearly, including execution flow and each component's
 responsibilities. Provide examples when requested. Give Alejandro room to
 implement unfamiliar concepts himself. Do not automatically complete the
 entire feature.
+For walkthroughs, explain the goal, why it matters, how it fits the existing
+code, and unfamiliar syntax. Work in testable steps. Let Alejandro implement
+each step, then review, debug, and verify it together.

@@ -1,0 +1,19 @@
+# Development roadmap
+
+Work in small, testable steps. Run build and lint after implementation.
+Check responsiveness and accessibility as each section is built.
+
+| Task | Status | Completion criteria |
+| --- | --- | --- |
+| 01 Initial setup | Complete | Starter UI removed, app structure in place, name renders, build and lint pass. |
+| 02 Repository guidelines | Complete | Git and app roots identified and development rules recorded in AGENTS.md. |
+| 03 Global SCSS | In progress (base styles confirmed) | Review element defaults and reduced motion. |
+| 04 Navbar | Pending | Personal mark, Work, About, Contact, and resume controls are responsive and keyboard accessible. |
+| 05 Hero | Pending | Name, role, and location remain legible across screen sizes. |
+| 06 Gameplay showcase | Pending (clips and posters available) | Real Cursed Knight clips support navigation, playback controls, clip indicator, and reduced motion. |
+| 07 Featured project | Pending | Cursed Knight overview, expandable engineering breakdown, source link, and verified play link when available. |
+| 08 Additional projects | Pending | Marketplace, GameSmith, and file system show accurate contributions and technologies. |
+| 09 About and contact | Pending | Background, experience, resume download, and approved contact links are present and verified. |
+| 10 Responsive design | Pending | Check all sections across breakpoints for overflow, readability, and usable controls. |
+| 11 Accessibility and optimization | Pending | Verify keyboard flow, focus, contrast, reduced motion, and media loading. |
+| 12 GitHub Pages | Pending | GitHub Actions publishes the production build and the live site, links, and assets are verified. |
