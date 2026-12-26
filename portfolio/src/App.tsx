@@ -1,3 +1,4 @@
+import Hero from './components/Hero/Hero'
 import Navbar from './components/Navbar/Navbar'
 
 function App() {
@@ -5,7 +6,7 @@ function App() {
     <>
       <Navbar />
       <main>
-        <h1>Alejandro Cruz-Garcia</h1>
+        <Hero />
       </main>
     </>
   )

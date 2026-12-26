@@ -33,6 +33,13 @@ passed. Edge checks at 320, 375, 768, and 1440px found no horizontal overflow.
 Tab order, visible focus, reduced motion, and the downloaded resume were verified.
 Connect `#work`, `#about`, and `#contact` when their sections are built.
 
+## Task 05 complete
+
+The hero contains the page's single heading, role, and location. Build and
+lint passed. Edge checks at eight widths from 320 to 1920px confirmed navbar
+alignment, a single heading, and no horizontal overflow.
+
 ## Next step
 
-Build the Task 05 hero with the existing name heading, role, and location.
+Build the Task 06 gameplay showcase with the three Cursed Knight clips
+and posters. Connect the Work link to the showcase.

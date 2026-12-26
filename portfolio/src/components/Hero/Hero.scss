@@ -1,0 +1,30 @@
+@use '../../styles/variables' as v;
+@use '../../styles/mixins' as m;
+
+.hero {
+  @include m.container;
+  @include m.flex-between;
+  flex-wrap: wrap;
+  gap: v.$spacing-md;
+  padding-block: clamp(2.25rem, 4vw, v.$spacing-3xl);
+
+  &__name {
+    font-size: clamp(2.8125rem, 6.6vw, 6.75rem);
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.075em;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+
+  &__role {
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  &__location {
+    display: block;
+    color: v.$color-text-secondary;
+  }
+}
